@@ -1,0 +1,94 @@
+{
+  "2002": {
+    "draw_count": 16,
+    "avg_main": 27.887
+  },
+  "2003": {
+    "draw_count": 47,
+    "avg_main": 26.574
+  },
+  "2004": {
+    "draw_count": 56,
+    "avg_main": 27.479
+  },
+  "2005": {
+    "draw_count": 56,
+    "avg_main": 26.964
+  },
+  "2006": {
+    "draw_count": 55,
+    "avg_main": 29.262
+  },
+  "2007": {
+    "draw_count": 66,
+    "avg_main": 29.818
+  },
+  "2008": {
+    "draw_count": 49,
+    "avg_main": 29.351
+  },
+  "2009": {
+    "draw_count": 57,
+    "avg_main": 28.789
+  },
+  "2010": {
+    "draw_count": 63,
+    "avg_main": 27.003
+  },
+  "2011": {
+    "draw_count": 58,
+    "avg_main": 29.745
+  },
+  "2012": {
+    "draw_count": 54,
+    "avg_main": 26.689
+  },
+  "2013": {
+    "draw_count": 52,
+    "avg_main": 29.442
+  },
+  "2014": {
+    "draw_count": 80,
+    "avg_main": 34.663
+  },
+  "2015": {
+    "draw_count": 74,
+    "avg_main": 34.7
+  },
+  "2016": {
+    "draw_count": 75,
+    "avg_main": 35.909
+  },
+  "2017": {
+    "draw_count": 74,
+    "avg_main": 34.273
+  },
+  "2018": {
+    "draw_count": 104,
+    "avg_main": 34.413
+  },
+  "2019": {
+    "draw_count": 105,
+    "avg_main": 35.655
+  },
+  "2020": {
+    "draw_count": 104,
+    "avg_main": 35.242
+  },
+  "2021": {
+    "draw_count": 105,
+    "avg_main": 34.246
+  },
+  "2022": {
+    "draw_count": 104,
+    "avg_main": 33.356
+  },
+  "2023": {
+    "draw_count": 104,
+    "avg_main": 34.987
+  },
+  "2024": {
+    "draw_count": 105,
+    "avg_main": 35.657
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "1": {
+    "draw_count": 154,
+    "avg_main": 32.043,
+    "avg_mega": 12.864
+  },
+  "2": {
+    "draw_count": 122,
+    "avg_main": 30.949,
+    "avg_mega": 11.828
+  },
+  "3": {
+    "draw_count": 147,
+    "avg_main": 32.388,
+    "avg_mega": 12.517
+  },
+  "4": {
+    "draw_count": 134,
+    "avg_main": 32.748,
+    "avg_mega": 12.418
+  },
+  "5": {
+    "draw_count": 134,
+    "avg_main": 31.688,
+    "avg_mega": 11.97
+  },
+  "6": {
+    "draw_count": 137,
+    "avg_main": 31.378,
+    "avg_mega": 13.066
+  },
+  "7": {
+    "draw_count": 132,
+    "avg_main": 31.514,
+    "avg_mega": 13.076
+  },
+  "8": {
+    "draw_count": 127,
+    "avg_main": 32.482,
+    "avg_mega": 11.11
+  },
+  "9": {
+    "draw_count": 133,
+    "avg_main": 32.989,
+    "avg_mega": 12.195
+  },
+  "10": {
+    "draw_count": 151,
+    "avg_main": 33.219,
+    "avg_mega": 11.815
+  },
+  "11": {
+    "draw_count": 145,
+    "avg_main": 32.837,
+    "avg_mega": 12.207
+  },
+  "12": {
+    "draw_count": 147,
+    "avg_main": 33.675,
+    "avg_mega": 11.966
+  }
+}

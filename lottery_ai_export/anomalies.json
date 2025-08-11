@@ -1,0 +1,487 @@
+{
+  "main": {
+    "expected": 118.78571428571429,
+    "by_number": [
+      {
+        "number": 10,
+        "count": 162,
+        "deviation_pct": 36.38
+      },
+      {
+        "number": 17,
+        "count": 155,
+        "deviation_pct": 30.49
+      },
+      {
+        "number": 31,
+        "count": 155,
+        "deviation_pct": 30.49
+      },
+      {
+        "number": 14,
+        "count": 151,
+        "deviation_pct": 27.12
+      },
+      {
+        "number": 46,
+        "count": 150,
+        "deviation_pct": 26.28
+      },
+      {
+        "number": 38,
+        "count": 149,
+        "deviation_pct": 25.44
+      },
+      {
+        "number": 20,
+        "count": 146,
+        "deviation_pct": 22.91
+      },
+      {
+        "number": 3,
+        "count": 144,
+        "deviation_pct": 21.23
+      },
+      {
+        "number": 29,
+        "count": 144,
+        "deviation_pct": 21.23
+      },
+      {
+        "number": 28,
+        "count": 143,
+        "deviation_pct": 20.38
+      },
+      {
+        "number": 8,
+        "count": 142,
+        "deviation_pct": 19.54
+      },
+      {
+        "number": 18,
+        "count": 141,
+        "deviation_pct": 18.7
+      },
+      {
+        "number": 48,
+        "count": 139,
+        "deviation_pct": 17.02
+      },
+      {
+        "number": 26,
+        "count": 137,
+        "deviation_pct": 15.33
+      },
+      {
+        "number": 24,
+        "count": 136,
+        "deviation_pct": 14.49
+      },
+      {
+        "number": 7,
+        "count": 135,
+        "deviation_pct": 13.65
+      },
+      {
+        "number": 11,
+        "count": 135,
+        "deviation_pct": 13.65
+      },
+      {
+        "number": 33,
+        "count": 135,
+        "deviation_pct": 13.65
+      },
+      {
+        "number": 52,
+        "count": 135,
+        "deviation_pct": 13.65
+      },
+      {
+        "number": 25,
+        "count": 133,
+        "deviation_pct": 11.97
+      },
+      {
+        "number": 30,
+        "count": 133,
+        "deviation_pct": 11.97
+      },
+      {
+        "number": 50,
+        "count": 133,
+        "deviation_pct": 11.97
+      },
+      {
+        "number": 15,
+        "count": 132,
+        "deviation_pct": 11.12
+      },
+      {
+        "number": 16,
+        "count": 132,
+        "deviation_pct": 11.12
+      },
+      {
+        "number": 21,
+        "count": 131,
+        "deviation_pct": 10.28
+      },
+      {
+        "number": 40,
+        "count": 131,
+        "deviation_pct": 10.28
+      },
+      {
+        "number": 42,
+        "count": 131,
+        "deviation_pct": 10.28
+      },
+      {
+        "number": 44,
+        "count": 131,
+        "deviation_pct": 10.28
+      },
+      {
+        "number": 22,
+        "count": 130,
+        "deviation_pct": 9.44
+      },
+      {
+        "number": 35,
+        "count": 130,
+        "deviation_pct": 9.44
+      },
+      {
+        "number": 19,
+        "count": 129,
+        "deviation_pct": 8.6
+      },
+      {
+        "number": 51,
+        "count": 129,
+        "deviation_pct": 8.6
+      },
+      {
+        "number": 5,
+        "count": 128,
+        "deviation_pct": 7.76
+      },
+      {
+        "number": 2,
+        "count": 127,
+        "deviation_pct": 6.92
+      },
+      {
+        "number": 36,
+        "count": 127,
+        "deviation_pct": 6.92
+      },
+      {
+        "number": 43,
+        "count": 127,
+        "deviation_pct": 6.92
+      },
+      {
+        "number": 45,
+        "count": 127,
+        "deviation_pct": 6.92
+      },
+      {
+        "number": 12,
+        "count": 125,
+        "deviation_pct": 5.23
+      },
+      {
+        "number": 27,
+        "count": 124,
+        "deviation_pct": 4.39
+      },
+      {
+        "number": 53,
+        "count": 124,
+        "deviation_pct": 4.39
+      },
+      {
+        "number": 4,
+        "count": 122,
+        "deviation_pct": 2.71
+      },
+      {
+        "number": 9,
+        "count": 122,
+        "deviation_pct": 2.71
+      },
+      {
+        "number": 32,
+        "count": 122,
+        "deviation_pct": 2.71
+      },
+      {
+        "number": 39,
+        "count": 122,
+        "deviation_pct": 2.71
+      },
+      {
+        "number": 41,
+        "count": 122,
+        "deviation_pct": 2.71
+      },
+      {
+        "number": 6,
+        "count": 120,
+        "deviation_pct": 1.02
+      },
+      {
+        "number": 13,
+        "count": 120,
+        "deviation_pct": 1.02
+      },
+      {
+        "number": 37,
+        "count": 119,
+        "deviation_pct": 0.18
+      },
+      {
+        "number": 34,
+        "count": 117,
+        "deviation_pct": -1.5
+      },
+      {
+        "number": 49,
+        "count": 117,
+        "deviation_pct": -1.5
+      },
+      {
+        "number": 56,
+        "count": 117,
+        "deviation_pct": -1.5
+      },
+      {
+        "number": 23,
+        "count": 114,
+        "deviation_pct": -4.03
+      },
+      {
+        "number": 54,
+        "count": 114,
+        "deviation_pct": -4.03
+      },
+      {
+        "number": 1,
+        "count": 113,
+        "deviation_pct": -4.87
+      },
+      {
+        "number": 47,
+        "count": 112,
+        "deviation_pct": -5.71
+      },
+      {
+        "number": 55,
+        "count": 98,
+        "deviation_pct": -17.5
+      },
+      {
+        "number": 66,
+        "count": 85,
+        "deviation_pct": -28.44
+      },
+      {
+        "number": 58,
+        "count": 84,
+        "deviation_pct": -29.28
+      },
+      {
+        "number": 64,
+        "count": 80,
+        "deviation_pct": -32.65
+      },
+      {
+        "number": 59,
+        "count": 76,
+        "deviation_pct": -36.02
+      },
+      {
+        "number": 57,
+        "count": 74,
+        "deviation_pct": -37.7
+      },
+      {
+        "number": 61,
+        "count": 70,
+        "deviation_pct": -41.07
+      },
+      {
+        "number": 62,
+        "count": 70,
+        "deviation_pct": -41.07
+      },
+      {
+        "number": 70,
+        "count": 70,
+        "deviation_pct": -41.07
+      },
+      {
+        "number": 68,
+        "count": 69,
+        "deviation_pct": -41.91
+      },
+      {
+        "number": 69,
+        "count": 69,
+        "deviation_pct": -41.91
+      },
+      {
+        "number": 63,
+        "count": 66,
+        "deviation_pct": -44.44
+      },
+      {
+        "number": 60,
+        "count": 64,
+        "deviation_pct": -46.12
+      },
+      {
+        "number": 67,
+        "count": 61,
+        "deviation_pct": -48.65
+      },
+      {
+        "number": 65,
+        "count": 58,
+        "deviation_pct": -51.17
+      }
+    ]
+  },
+  "mega": {
+    "expected": 66.52,
+    "by_number": [
+      {
+        "number": 9,
+        "count": 84,
+        "deviation_pct": 26.28
+      },
+      {
+        "number": 3,
+        "count": 82,
+        "deviation_pct": 23.27
+      },
+      {
+        "number": 13,
+        "count": 82,
+        "deviation_pct": 23.27
+      },
+      {
+        "number": 11,
+        "count": 81,
+        "deviation_pct": 21.77
+      },
+      {
+        "number": 10,
+        "count": 80,
+        "deviation_pct": 20.26
+      },
+      {
+        "number": 7,
+        "count": 78,
+        "deviation_pct": 17.26
+      },
+      {
+        "number": 4,
+        "count": 77,
+        "deviation_pct": 15.75
+      },
+      {
+        "number": 15,
+        "count": 75,
+        "deviation_pct": 12.75
+      },
+      {
+        "number": 1,
+        "count": 73,
+        "deviation_pct": 9.74
+      },
+      {
+        "number": 6,
+        "count": 69,
+        "deviation_pct": 3.73
+      },
+      {
+        "number": 8,
+        "count": 68,
+        "deviation_pct": 2.22
+      },
+      {
+        "number": 12,
+        "count": 68,
+        "deviation_pct": 2.22
+      },
+      {
+        "number": 2,
+        "count": 65,
+        "deviation_pct": -2.29
+      },
+      {
+        "number": 14,
+        "count": 65,
+        "deviation_pct": -2.29
+      },
+      {
+        "number": 22,
+        "count": 64,
+        "deviation_pct": -3.79
+      },
+      {
+        "number": 24,
+        "count": 63,
+        "deviation_pct": -5.29
+      },
+      {
+        "number": 21,
+        "count": 61,
+        "deviation_pct": -8.3
+      },
+      {
+        "number": 5,
+        "count": 60,
+        "deviation_pct": -9.8
+      },
+      {
+        "number": 19,
+        "count": 59,
+        "deviation_pct": -11.3
+      },
+      {
+        "number": 25,
+        "count": 58,
+        "deviation_pct": -12.81
+      },
+      {
+        "number": 18,
+        "count": 57,
+        "deviation_pct": -14.31
+      },
+      {
+        "number": 20,
+        "count": 57,
+        "deviation_pct": -14.31
+      },
+      {
+        "number": 17,
+        "count": 52,
+        "deviation_pct": -21.83
+      },
+      {
+        "number": 16,
+        "count": 44,
+        "deviation_pct": -33.85
+      },
+      {
+        "number": 23,
+        "count": 41,
+        "deviation_pct": -38.36
+      }
+    ]
+  }
+}

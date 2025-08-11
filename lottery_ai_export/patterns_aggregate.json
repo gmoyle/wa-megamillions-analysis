@@ -1,0 +1,15 @@
+{
+  "mostly_low": 447,
+  "sum_bucket::50-99": 114,
+  "sum_bucket::150-199": 667,
+  "sum_bucket::100-149": 547,
+  "consecutive_pairs": 520,
+  "all_even": 55,
+  "mostly_high": 195,
+  "sum_bucket::0-49": 3,
+  "consecutive_triplets": 30,
+  "sum_bucket::200-249": 295,
+  "all_odd": 32,
+  "sum_bucket::250-299": 35,
+  "sum_bucket::300-349": 2
+}
